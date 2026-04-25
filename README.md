@@ -1,47 +1,62 @@
 # Python Freelance Portfolio
 
-Python automation scripts for data extraction, web scraping, and data cleaning.
+Python automation scripts for web scraping, data extraction, and data cleaning.
 
 ---
 
-## Projects
+## Project 1 — Web Scraper with PDF Report
 
-### 1. Web Scraper — Books Data
 **File:** `scrape_to_pdf.py`
 
 Scrapes book titles, prices, ratings, and availability from a live website.
-Outputs a formatted PDF report with 60+ records.
+Automatically generates a clean, formatted PDF report with 60+ records.
 
-**Tech:** `requests`, `BeautifulSoup`, `ReportLab`
+**Tech:** `requests` `BeautifulSoup` `ReportLab`
+
+![Web Scraping Output](preview_scraping.png)
 
 ---
 
-### 2. Data Cleaning Demo
+## Project 2 — Data Cleaning & Transformation
+
 **File:** `generate_cleaning_demo.py`
 
-Demonstrates automated data cleaning:
+Automated data cleaning pipeline:
 - Removes duplicate rows
-- Standardizes names, emails, phone numbers, dates, city names
+- Standardizes names, emails, phone numbers, dates, and city names
 - Flags missing and invalid values
-- Outputs a before/after PDF report
+- Generates a before/after PDF report
 
 **Tech:** `ReportLab`
 
+![Data Cleaning Output](preview_cleaning.png)
+
 ---
 
-### 3. Excel Report Generator
+## Project 3 — Excel Report Generator
+
 **File:** `generate_sample.py`
 
-Generates a formatted Excel report with product data, alternating row colors,
-auto-filter, frozen header row, and a bar chart.
+Generates a formatted Excel report with:
+- Color-coded headers and alternating rows
+- Auto-filter and frozen header
+- Bar chart visualization
 
 **Tech:** `openpyxl`
 
 ---
 
-## Services on Fiverr
+## Installation
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Services Available on Fiverr
 
 - Web scraping & data extraction from any website
-- Excel / Google Sheets automation
+- Excel / Google Sheets automation with Python
 - CSV & Excel data cleaning and transformation
-- Custom Python scripts for repetitive tasks
+- Custom Python scripts for any repetitive task
